@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ciudad</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                background: steelblue;
+            }
+
+            .padre {
+                width: 100%;
+                height: 100vh;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .edificios {
+                position: absolute;
+                bottom: 70px;
+                width: 100%;
+                display: flex;
+                align-items: flex-end;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .edificio {
+                background: dimgray;
+                border-radius: 4px 4px 0 0;
+                position: relative;
+            }
+
+            .edificio-uno {
+                width: 80px;
+                height: 180px;
+            }
+
+            .edificio-dos {
+                width: 100px;
+                height: 280px;
+            }
+
+            .edificio-tres {
+                width: 80px;
+                height: 150px;
+            }
+
+            .ventana {
+                width: 16px;
+                height: 20px;
+                background: gold;
+                border-radius: 2px;
+                position: absolute;
+                opacity: 0.8;
+            }
+
+            .edificio-uno .ventana:nth-child(1) { 
+                top: 20px; 
+                left: 14px; 
+            }
+            .edificio-uno .ventana:nth-child(2) { 
+                top: 20px; 
+                right: 14px; 
+            }
+            .edificio-uno .ventana:nth-child(3) { 
+                top: 60px; 
+                left: 14px; }
+
+            .edificio-uno .ventana:nth-child(4) { 
+                top: 60px; 
+                right: 14px; 
+            }
+
+            .edificio-dos .ventana:nth-child(1) {
+                top: 20px; 
+                left: 18px; 
+            
+            }
+
+        
+            .edificio
+            -dos .ventana:nth-child(2) { 
+                top: 20px; 
+                right: 18px; 
+            }
+            .edificio-dos .ventana:nth-child(3) { 
+                top: 70px; 
+                left: 18px; 
+            }
+            .edificio-dos .ventana:nth-child(4) { 
+                top: 70px; 
+                right: 18px; 
+            }
+            .edificio-dos .ventana:nth-child(5) { 
+                top: 120px;
+                left: 18px; 
+            }
+            .edificio-dos .ventana:nth-child(6) { 
+                top: 120px;
+                right: 18px;
+            }
+            .edificio-tres .ventana:nth-child(1) { 
+                top: 20px; 
+                left: 14px;
+             }
+            .edificio-tres .ventana:nth-child(2) { 
+                top: 20px; 
+                right: 14px; 
+            }
+            .edificio-tres .ventana:nth-child(3) { 
+                top: 60px; 
+                left: 14px; 
+            }
+            .edificio-tres .ventana:nth-child(4) { 
+                top: 60px; 
+                right: 14px; 
+            }
+
+            .edificio:hover {
+                animation: temblar 0.15s ease-in-out infinite;
+            }
+
+            @keyframes temblar {
+                0% {
+                    transform: translateX(0px);
+                }
+                25% {
+                    transform: translateX(-5px);
+                }
+                50% {
+                    transform: translateX(5px);
+                }
+                75% {
+                    transform: translateX(-3px);
+                }
+                100% {
+                    transform: translateX(0px);
+                }
+            }
+
+            .calle {
+                width: 100%;
+                height: 70px;
+                background: #333;
+                position: absolute;
+                bottom: 0;
+                border-top: 4px solid #555;
+            }
+
+            .carro {
+                position: absolute;
+                bottom: 12px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                animation: Carro 4s linear infinite;
+            }
+
+            .techo {
+                width: 50px;
+                height: 22px;
+                background: crimson;
+                border-radius: 8px 8px 0 0;
+            }
+
+            .carroceria {
+                width: 80px;
+                height: 24px;
+                background: crimson;
+                border-radius: 4px;
+            }
+
+            .ruedas {
+                display: flex;
+                justify-content: space-between;
+                width: 74px;
+            }
+
+            .rueda {
+                width: 18px;
+                height: 18px;
+                background: black;
+                border-radius: 50%;
+            }
+
+            @keyframes Carro {
+                0% {
+                    left: -120px;
+                }
+                100% {
+                    left: 110%;
+                }
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="padre">
+            <div class="edificios">
+                <div class="edificio edificio-uno">
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                </div>
+                <div class="edificio edificio-dos">
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                </div>
+                <div class="edificio edificio-tres">
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                    <div class="ventana"></div>
+                </div>
+            </div>
+            <div class="calle"></div>
+            <div class="carro">
+                <div class="techo"></div>
+                <div class="carroceria"></div>
+                <div class="ruedas">
+                    <div class="rueda"></div>
+                    <div class="rueda"></div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
